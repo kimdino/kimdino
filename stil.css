@@ -1,5 +1,6 @@
 body	{
 	background-color: #11bbbb;
+		font-family: Courier New, Courier, monospace;
 }
 
 p {
@@ -17,7 +18,6 @@ h2 {
 	margin-left: 20px;
 	margin-right: 10px;
 }
-
 
 /* lenker */
 a:link  {
